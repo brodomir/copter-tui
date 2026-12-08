@@ -1,5 +1,7 @@
 # Copter TUI
 
+![Copter TUI Screenshot](copter-tui.png)
+
 A terminal recreation of the classic arcade cave-flyer, written in Rust with `ratatui` and `rodio`.
 
 > Inspired by the classic **Helicopter Caves** by **seethrou.co.uk**.
